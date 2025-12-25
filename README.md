@@ -1,5 +1,9 @@
 ## Hi there 👋
+### 🛠️ Tech Stack
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
+### 👋 Hello!
+![Header](https://capsule-render.vercel.app/api?type=waving&color=timeAuto&height=250&section=header&text=Kamdisbul&fontSize=70&animation=fadeIn)
 <!--
 **kamdisbul/kamdisbul** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
